@@ -1,8 +1,10 @@
+### Swagger UI
+Inicie a aplicaçãoe e acesse http://localhost:8080/swagger-ui/index.html
 
 ### Autenticação
-- POST `/auth/login`
+- POST `api/auth/login`
   - Autentica o usuário e retorna um token JWT
-- POST `/auth/register`
+- POST `api/auth/register`
   - Registra um novo usuário
 
 ### Usuários
