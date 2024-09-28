@@ -11,15 +11,13 @@ Bem-vindo à wiki do projeto Adote na Web. Aqui você encontrará informações 
 
 ## Guias de Desenvolvimento
 - [Documentação](./Documentação)
-- [Guia de Contribuição](./Guia-de-Contribuição)
+- [Guia de Contribuição]()
 - [Padrões de Código](./Padrões-de-Código)
-- [Processo de Code Review](./Processo-de-Code-Review)
 
 ## Documentação da API
 
 - [Visão Geral da API](./Visão-Geral-da-API)
 - [Endpoints](./Endpoints)
-- [Autenticação e Autorização](./Autenticação-e-Autorização)
 
 ## Deployment e Operações
 
