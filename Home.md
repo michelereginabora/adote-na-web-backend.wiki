@@ -10,7 +10,7 @@ Bem-vindo à wiki do projeto Adote na Web. Aqui você encontrará informações 
 4. [Modelo de Banco de Dados](./Modelo-de-Banco-de-Dados)
 
 ## Guias de Desenvolvimento
-- [Anotações SPRING-LOMBOK-JPA](./Anotações)
+- [Documentação](./Documentação)
 - [Guia de Contribuição](./Guia-de-Contribuição)
 - [Padrões de Código](./Padrões-de-Código)
 - [Processo de Code Review](./Processo-de-Code-Review)
