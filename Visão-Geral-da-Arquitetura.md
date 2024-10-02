@@ -23,6 +23,7 @@ com.adotenaweb
 │   └── dtos
 ├── config
 ├── security
+├── routes
 └── exceptions
 ```
 
@@ -50,6 +51,17 @@ com.adotenaweb
 
 - **Entities**: Representam as tabelas do banco de dados.
 - **DTOs (Data Transfer Objects)**: Usados para transferir dados entre camadas.
+
+### 5. Rotas (Routes) e Segurança (JWT)
+- As rotas estão organizadas em diferentes categorias para facilitar o gerenciamento de acessos:
+  - **Rotas Públicas**: Acessíveis sem autenticação.
+  - **Rotas Admin**: Exclusivas para usuários com privilégios de administrador.
+  - **Rotas Autenticadas**: Requerem autenticação via JWT para acesso.
+
+- Na pasta `Security`, a segurança da aplicação é configurada usando JWT (JSON Web Tokens), com os seguintes componentes principais:
+  - **`JwtFilter`**: Filtro responsável por interceptar requisições e validar o token JWT presente nos cabeçalhos.
+  - **`TokenService`**: Serviço responsável pela geração, validação e manipulação dos tokens JWT.
+  - **`SecurityConfig`**: Classe de configuração de segurança que define as regras de acesso às rotas, aplicando autenticação e autorização.
 
 ## Boas Práticas do Spring
 
