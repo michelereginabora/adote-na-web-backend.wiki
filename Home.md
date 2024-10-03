@@ -11,7 +11,7 @@ Bem-vindo à wiki do projeto Adote na Web. Aqui você encontrará informações 
 
 ## Guias de Desenvolvimento
 - [Documentação](./Documentação)
-- [Guia de Contribuição]()
+- [Guia de Contribuição](https://github.com/michelereginabora/adote-na-web-backend/blob/main/CONTRIBUTING.md)
 - [Padrões de Código](./Padrões-de-Código)
 
 ## Documentação da API
