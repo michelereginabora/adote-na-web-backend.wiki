@@ -6,7 +6,7 @@
 - Pacotes: minúsculas (já em conformidade)
 
 ## Formatação
-Utilizar o plugin `fmt-maven-plugin` para manter a formatação padronizada, sempre antes de enviar um commit.
+Utilizar o plugin `fmt-maven-plugin` para manter o padrão [google-java-format](https://github.com/google/google-java-format), sempre antes de enviar um commit.
 - Executar `mvn com.spotify.fmt:fmt-maven-plugin:format` via linha de comando.
 
 ## Padrões por Camada
