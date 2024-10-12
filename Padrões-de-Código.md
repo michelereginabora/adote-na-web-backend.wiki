@@ -5,6 +5,10 @@
 - Constantes: UPPER_SNAKE_CASE (ex: `MAX_ADOPTION_LIMIT`)
 - Pacotes: minúsculas (já em conformidade)
 
+## Formatação
+Utilizar o plugin `fmt-maven-plugin` para manter a formatação padronizada, sempre antes de enviar um commit.
+- Executar `mvn com.spotify.fmt:fmt-maven-plugin:format` via linha de comando.
+
 ## Padrões por Camada
 
 ### Controllers
